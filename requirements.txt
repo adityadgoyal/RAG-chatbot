@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+langchain
+langchain-community
+langchain-openai
+sentence-transformers
+faiss-cpu
+streamlit
+tqdm
+python-dotenv
